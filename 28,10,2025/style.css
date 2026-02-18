@@ -1,0 +1,98 @@
+.container{
+ width: 1000px;
+ height: 100vh;
+ border: 2px solid black;
+ margin: 0 auto;
+ display: flex;
+}
+.menu{
+    width: 300px ;
+    height: 100vh;
+    border: 2px solid red;
+}
+.content{
+    width: 700px ;
+    height: 100vh;
+    border: 2px solid green;
+    
+}
+.logo{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin: 20px 90px auto;
+}
+.orders{
+    width: 150px;
+    height: 50px ;
+    margin: 20px 60px auto;
+    border: 2px solid black;
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 10px;
+}
+.products{
+    width: 150px;
+    height: 50px ;
+    margin: 20px 60px auto;
+    border: 2px solid black;
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 10px;
+    
+}
+.ordersDiv{
+    background-color: red;
+    width: 700px ;
+    height: 100vh;
+}
+.productsDiv{
+    background-color: green;
+    width: 700px ;
+    height: 100vh;
+    display: none;
+}
+.ordersShow{
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+      display: flex;
+}
+.productsShow{
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+    display: flex;
+}
+.ordersShow{
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+      display: flex;
+  }
+.productsSubmitBtn{
+    border-radius: 10px;
+    background-color: blue;
+    color: white;
+    font-size: 15px;
+    width: 150px;
+    height: 50px;
+}
+.ordersSubmitBtn{
+    border-radius: 10px;
+    background-color: blue;
+    color: white;
+    font-size: 15px;
+    width: 150px;
+    height: 50px;
+}
+.productsidebar{
+    display: none;
+}
+.ordersSidebar{
+    display: none;
+}
+.table, td, th, tr{
+border: 2px solid black;
+background-color: white;
+}

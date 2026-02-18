@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    
+<div class="container">
+     <div class="menu">
+        <div>
+            <img class="logo" src="./images/fast-food logo.jpg" alt="">
+        </div>
+        <div >
+            <button onclick="handleOrders()" class="orders" id="ordersbtn">Buyurtmalar</button>
+        </div>
+        <div >
+            <button onclick="handleProducts()" class="products" id="productsbtn">Mahsulotlar</button>
+        </div>
+     </div>
+
+     <div class="content">
+        <div class="ordersDiv" id="ordersDiv">
+             <div class="ordersShow">
+                <h1>Buyurtmalar</h1>
+                <button onclick="ordersSubmitBtn()" class="ordersSubmitBtn">Buyurtma berish </button>
+             </div>
+            
+            <div class="ordersShow">
+                <div>
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th>№</th>
+                                <th>Xaridor nomi</th>
+                                <th>telefon raqam</th>
+                                <th>Mahsulot</th>
+                                <th>Mahsulot soni</th>
+                            </tr>
+                        </thead>
+                        <tbody id="ordersTable">
+                           
+                        </tbody>
+                    </table>
+                </div>
+                <div id="ordersSidebar" class="ordersSidebar">
+                    <input type="text" id="costumer" placeholder="Xaridor nomi"> <br>
+                    <input type="number" id="phone" placeholder="telefon raqam"><br>
+                    <select  id="ordersselect">
+                         <option value="non">non-2000</option>
+                         <option value="kola">kola-8000</option>
+                         <option value="koffee">koffee</option>
+                         <option value=""></option>
+                         <option value=""></option>
+                    </select>
+                    <input type="number" id="count" placeholder="Mahsulot soni"><br>
+                    <button onclick="handleOrdersSaved()">Saqlash</button>
+                    <button onclick="handleOrdersClose()">Yopish</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="productsDiv" id="productsDiv">
+            <div class="productsShow"> 
+                <h1>Mahsulotlar</h1> 
+                <button onclick="productsSubmitBtn()" class="productsSubmitBtn">Mahsulot kiritish</button>
+             </div>
+            <div class="productsShow">
+                <div>
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th>№</th>
+                                <th>ahsulot nomi</th>
+                                <th>Mahsulot narxi</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="productsTable">
+                           
+                        </tbody>
+                    </table>
+                </div>
+                <div id="productsidebar" class="productsidebar">
+                    <input type="text" id="productInput" placeholder="Mahsulot nomi"> <br>
+                    <input type="number" id="priceInput" placeholder="Mahsulot narxi"><br>
+                    <button onclick="handleSubmitSaved()">Saqlash</button>
+                    <button onclick="handleSubmitClose()">Yopish</button>
+                </div>
+            </div>
+        </div>
+     </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+    <script src="./app.js"></script>
+</body>
+</html>
